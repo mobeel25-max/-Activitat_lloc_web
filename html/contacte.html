@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacte - Llibreria Boutique</title>
+    <link rel="stylesheet" href="../css/estils.css">
+</head>
+<body>
+    <header>
+        <h1>Atenció al Client</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="catàleg.html">Catàleg</a></li>
+                <li><a href="famosos.html">Famosos</a></li>
+                <li><a href="terror.html">Terror</a></li>
+                <li><a href="contacte.html">Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Envia'ns la teva consulta</h2>
+            <p>Tens algun dubte sobre un llibre o una comanda? Omple el següent formulari i et respondrem en menys de 24 hores.</p>
+            
+            <form action="#" method="post">
+                <label for="nom">Nom Complet:</label>
+                <input type="text" id="nom" name="nom" placeholder="El teu nom..." required>
+
+                <label for="correu">Correu Electrònic:</label>
+                <input type="email" id="correu" name="correu" placeholder="exemple@correu.com" required>
+
+                <label for="tema">Tema de la consulta:</label>
+                <select id="tema" name="tema" style="width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 6px;">
+                    <option value="informacio">Informació General</option>
+                    <option value="comanda">Estat d'una comanda</option>
+                    <option value="suggeriment">Suggeriments</option>
+                </select>
+
+                <label for="missatge">Missatge:</label>
+                <textarea id="missatge" name="missatge" rows="6" placeholder="Com et podem ajudar?" required></textarea>
+
+                <button type="submit">Enviar Formulari</button>
+            </form>
+        </section>
+
+        <section style="margin-top: 40px; text-align: center;">
+            <h2>On som?</h2>
+            <p>Carrer de la Lectura, 123<br>08001 Barcelona</p>
+            <p>Telèfon: 93 123 45 67</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Llibreria Boutique. Fem de la lectura un plaer.</p>
+    </footer>
+</body>
+</html>
